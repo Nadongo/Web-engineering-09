@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>TwitterClone</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= stylesheet_link_tag 'application', media: 'all', 'data-turbolinks-track': 'reload' %>
+  </head>
+
+  <body>
+  <header style="background-color: #333; color: white; padding: 15px; text-align: center;">
+    <h1>Twitter Clone App</h1>
+    <nav>
+      <%= link_to 'Home / Tweets', posts_path, style: "color: white; margin-right: 15px;" %>
+      <%= link_to 'New Tweet', new_post_path, style: "color: #4CAF50;" %>
+    </nav>
+  </header>
+
+  <main style="padding: 20px; min-height: 400px; max-width: 800px; margin: 0 auto;">
+    <% if notice %>
+      <p style="color: green; background-color: #e8f5e9; padding: 10px; border-radius: 4px;"><%= notice %></p>
+    <% end %>
+
+    <%= yield %>
+  </main>
+
+  <footer style="background-color: #f1f1f1; padding: 10px; text-align: center; border-top: 1px solid #ccc; margin-top: 20px;">
+    <p>Twitter Clone Assignment © 2026</p>
+  </footer>
+</body>
+</html>
